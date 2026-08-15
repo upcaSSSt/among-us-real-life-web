@@ -1,0 +1,68 @@
+proceeding = setTimeout(startProceeding, 10_000 + 5000 + 4000);
+
+<TextBtn
+            img-name="kill"
+            :text="killSec"
+            font-size="80px"
+            :active="activeKill"
+            @text-btn-click="showKillPanel = !showKillPanel"
+          />
+
+<PanelWrapper
+          :show="showReportPanel"
+          color="#3f5749"
+          :filter-by="(amogus) => !amogus.isAlive && !amogus.isOldGhost"
+          @icon-click="report"
+        >
+          <TextBtn
+            img-name="report"
+            text="report"
+            @text-btn-click="showReportPanel = !showReportPanel"
+          />
+        </PanelWrapper>
+
+const nMainRoles = constr.n - roles[mainRole].reduce((sum, cur) => sum + cur.n, 0) + i; ////
+    for (; i < nMainRoles; i++) {
+      const id = randSwap(connectedIds, i);
+      amoguses[id] = new constr(id, entries[id].name);
+    }
+
+  @media (max-width: $tablet) {
+    &__border {
+      width: calc(v-bind('sizes[0].w') - 22px);
+    }
+    &__top {
+      //width: calc(v-bind('sizes[1].w') - 20px);
+      //height: calc(v-bind('sizes[1].h') - 19px);
+    }
+    &__bottom {
+      //width: calc(v-bind('sizes[2].w') - 20px);
+      //height: calc(v-bind('sizes[2].h') - 26px);
+    }
+  }
+  @media (max-width: $mobileSmall) {
+    &__border {
+      width: calc(v-bind('sizes[0].w') - 56px);
+    }
+    &__top {
+      width: calc(v-bind('sizes[1].w') - 50px);
+      height: calc(v-bind('sizes[1].h') - 50px);
+    }
+    &__bottom {
+      width: calc(v-bind('sizes[2].w') - 50px);
+      height: calc(v-bind('sizes[2].h') - 64px);
+    }
+
+<div class="panel-wrapper" v-if="amoguses[socket.id].isAlive">
+          <div v-show="showReportPanel" class="panel-wrapper__panel panel above">
+            <template v-for="(amogus, id) in amoguses" :key="amogus.colorName">
+              <button v-if="!amogus.isAlive && !amogus.isOldGhost" @click="report(id)">
+                <AmogusBody sprite="icon" :color="amogus.color" />
+                <p>
+                  {{ amogus.name }}
+                </p>
+              </button>
+            </template>
+          </div>
+          <TextBtn img-name="report" text="report" @text-btn-click="showReportPanel = !showReportPanel" />
+        </div>
